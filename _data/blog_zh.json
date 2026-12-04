@@ -6,5 +6,10 @@
   "/blog/when-algorithmic-exploration-becomes-cheap/": {
     "title": "当算法探索变得廉价",
     "description": "我们从八个 AI 智能体辅助的 EDA 研究项目和 8,420 篇论文中，看到了哪些变化？"
+  },
+  "/blog/beyond-geometric-optimality-in-chiplet-physical-design/": {
+    "title": "几何最优之外的芯粒物理设计",
+    "author": "黄锦鸿",
+    "description": "把多光罩制造规则与供电完整性约束带进 2.5D 芯粒布局布线，并重新审视静态几何指标与系统性能之间的关系。"
   }
 }
