@@ -2,7 +2,7 @@
   {
     "id": "B2b",
     "topics": ["ai","physical","analog"],
-    "title": "[Machine Learning for Analog Layout](https://www.barnesandnoble.com/w/machine-learning-applications-in-electronic-design-automation-haoxing-ren/1141727406)",
+    "title": "[Machine Learning for Analog Layout](https://doi.org/10.1007/978-3-031-13074-8_17)",
     "authors": "Steven M. Burns, Hao Chen, Tonmoy Dhar, Ramesh Harjani, Jiang Hu, Nibedita Karmokar, Kishor Kunal, Yaguang Li, Yishuang Lin, Mingjie Liu, Meghna Madhusudan, Parijat Mukherjee, David Z. Pan, Jitesh Poojary, S. Ramprasath, Sachin S. Sapatnekar, Arvind K. Sharma, Wenbin Xu, Soner Yaldiz, and Keren Zhu,",
     "author_names": [
       "Steven M. Burns",
@@ -39,7 +39,7 @@
   {
     "id": "B2a",
     "topics": ["ai","analog"],
-    "title": "[Machine Learning for Analog Circuit Sizing](https://www.barnesandnoble.com/w/machine-learning-applications-in-electronic-design-automation-haoxing-ren/1141727406)",
+    "title": "[Machine Learning for Analog Circuit Sizing](https://doi.org/10.1007/978-3-031-13074-8_12)",
     "authors": "Ahmet F. Budak\\*, Shuhan Zhang\\*, Mingjie Liu, Wei Shi, Keren Zhu, and David Z. Pan,",
     "author_names": [
       "Ahmet F. Budak",
@@ -59,7 +59,7 @@
   {
     "id": "B1",
     "topics": ["analog"],
-    "title": "[CAD for Analog/Mixed-Signal Integrated Circuits](https://www.amazon.com/Advances-Semiconductor-Technologies-Selected-Conventional/dp/1119869587)",
+    "title": "[CAD for Analog/Mixed-Signal Integrated Circuits](https://doi.org/10.1002/9781119869610.ch3)",
     "authors": "Mohamed B. Alawieh, Ahmet F. Budak, Hao Chen, Mingjie Liu, David Z. Pan, Wei Shi, Xiyuan Tang, Shuhan Zhang and Keren Zhu",
     "author_names": [
       "Mohamed B. Alawieh",
@@ -118,7 +118,7 @@
       "ai",
       "computing"
     ],
-    "title": "Async-SRBO: Disagreement-Driven Asynchronous Self-Review Bayesian Optimization for Microarchitecture Design Space Exploration",
+    "title": "[Async-SRBO: Disagreement-Driven Asynchronous Self-Review Bayesian Optimization for Microarchitecture Design Space Exploration](https://doi.org/10.1109/tcad.2026.3759226)",
     "authors": "Yiyang Zhao, Xuyang Zhao, Zheng Wu, Tianning Gao, Keren Zhu, Zhaori Bi†, Changhao Yan†, Dian Zhou, and Xuan Zeng†",
     "author_names": [
       "Yiyang Zhao",
@@ -135,7 +135,6 @@
     "year": 2026,
     "type": "Journal",
     "notes": [
-      "Accepted",
       "† Corresponding authors"
     ],
     "anchors": [
@@ -145,7 +144,7 @@
   {
     "id": "J22",
     "topics": ["ai", "synthesis"],
-    "title": "HOLMES 2.0: Holistic Optimization and Learning-based Multi-model Exploration System for High-Level Synthesis",
+    "title": "[HOLMES 2.0: Holistic Optimization and Learning-based Multi-model Exploration System for High-Level Synthesis](https://doi.org/10.1109/tcad.2026.3753186)",
     "authors": "Yujie Yan, Guanhua Chen, Ruiyu Lyu, Huizhen Kuang, Lingli Wang, and Keren Zhu†",
     "author_names": [
       "Yujie Yan",
@@ -159,7 +158,6 @@
     "year": 2026,
     "type": "Journal",
     "notes": [
-      "Accepted",
       "† Corresponding author"
     ],
     "anchors": [
@@ -201,7 +199,7 @@
   {
     "id": "J20",
     "topics": ["ai","synthesis"],
-    "title": "Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis",
+    "title": "[Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis](https://doi.org/10.1145/3871844)",
     "authors": "Yujie Yan, Guanhua Chen, Yukang Chen, Jiaxin Huang, Jianyi Cheng, and Keren Zhu†",
     "author_names": [
       "Yujie Yan",
@@ -225,7 +223,7 @@
   {
     "id": "J19",
     "topics": ["ai","analog"],
-    "title": "AnalogGym-Opt: An Open and Practical Optimization Infrastructure for LLM-Assisted Analog Circuit Sizing with GRPO",
+    "title": "[AnalogGym-Opt: An LLM-Oriented Optimization Infrastructure for Analog Circuit Sizing with GRPO](https://doi.org/10.1109/tcad.2026.3733612)",
     "authors": "Jintao Li, Haochang Zhi, Yongji Long, Weixuan Liu, Yanhan Zeng, Keren Zhu, Shui Yu†, and Yun Li†",
     "author_names": [
       "Jintao Li",
@@ -247,7 +245,7 @@
   {
     "id": "J18",
     "topics": ["analog"],
-    "title": "A Behavior-Centric Methodology for High-Performance Amplifier Sizing",
+    "title": "[A Behavior-Centric Methodology for High-Performance Amplifier Sizing](https://doi.org/10.1109/tcad.2026.3725982)",
     "authors": "Haochang Zhi\\*, Jintao Li\\*, Keren Zhu, Yun Li, Weiwei Shan†, and Wanyuan Qu†",
     "author_names": [
       "Haochang Zhi",
@@ -268,7 +266,7 @@
   {
     "id": "J17",
     "topics": ["ai","modeling"],
-    "title": "S3HDBO: Sensitivity-Guided Search Region Scaling High-Dimensional Bayesian Optimization for BSIM-CMG Parameter Extraction",
+    "title": "[S3HDBO: Sensitivity-Guided Search Region Scaling High-Dimensional Bayesian Optimization for BSIM-CMG Parameter Extraction](https://doi.org/10.1109/ted.2026.3665864)",
     "authors": "Ruiyu Lyu, Zhaori Bi†, Keren Zhu, Ye Lu and Xuan Zeng†",
     "author_names": [
       "Ruiyu Lyu",
@@ -287,7 +285,7 @@
   {
     "id": "J16",
     "topics": ["ai","synthesis","physical"],
-    "title": "PhyLS: An AI-driven Physically Aware Synthesis Platform",
+    "title": "[PhyLS: An AI-driven Physically Aware Synthesis Platform](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-025-51861-4)",
     "authors": "Hongyang Pan, Cunqing Lan, Zhiang Wang†, Keren Zhu†",
     "author_names": [
       "Hongyang Pan",
@@ -295,8 +293,8 @@
       "Zhiang Wang",
       "Keren Zhu"
     ],
-    "venue": "Frontiers of Computer Science, 2026.",
-    "year": 2026,
+    "venue": "Frontiers of Computer Science, 21(6), 2106205, 2027.",
+    "year": 2027,
     "type": "Journal",
     "notes": [
       "† Corresponding authors"
@@ -308,7 +306,7 @@
   {
     "id": "J15",
     "topics": ["modeling"],
-    "title": "An Accurate and Efficient Stochastic Solver for Transient Thermal Analysis with Mixed Boundary Conditions",
+    "title": "[An Accurate and Efficient Stochastic Solver for Transient Thermal Analysis with Mixed Boundary Conditions](https://doi.org/10.1109/tcpmt.2025.3639214)",
     "authors": "Zhixuan Dong, Yuan Meng, Changhao Yan, Zhaori Bi, Keren Zhu, Sheng-Guo Wang, Dian Zhou, and Xuan Zeng",
     "author_names": [
       "Zhixuan Dong",
@@ -431,45 +429,51 @@
   {
     "id": "J9",
     "topics": ["ai"],
-    "title": "[The Dawn of AI-Native EDA: Promises and Challenges of Large Circuit Models](https://arxiv.org/abs/2403.07257)",
-    "authors": "Tsung-Yi Ho, Sadaf Khan, Jinwei Liu, Yi Liu, Zhengyuan Shi, Ziyi Wang, Qiang Xu, Evangeline F.Y. Young, Bei Yu, Ziyang Zheng, Binwu Zhu, Keren Zhu, Yiqi Che, Yun Liang, Yibo Lin, Guojie Luo, Guangyu Sun, Runsheng Wang, Xinming Wei, Chenhao Xue, Haoyi Zhang, Zuodong Zhang, Yuxiang Zhao, Sunan Zou, Lei Chen, Yu Huang, Min Li, Dimitrios Tsaras, Mingxuan Yuan, Hui-Ling Zhen, Zhufei Chu, Wenji Fang, Xingquan Li and Zhiyao Xie",
+    "title": "[Large circuit models: opportunities and challenges](https://doi.org/10.1007/s11432-024-4155-7)",
+    "authors": "Lei Chen, Yiqi Chen, Zhufei Chu, Wenji Fang, Tsung-Yi Ho, Ru Huang, Yu Huang, Sadaf Khan, Min Li, Xingquan Li, Yu Li, Yun Liang, Jinwei Liu, Yi Liu, Yibo Lin, Guojie Luo, Hongyang Pan, Zhengyuan Shi, Guangyu Sun, Dimitrios Tsaras, Runsheng Wang, Ziyi Wang, Xinming Wei, Zhiyao Xie, Qiang Xu, Chenhao Xue, Junchi Yan, Jun Yang, Bei Yu, Mingxuan Yuan, Evangeline F. Y. Young, Xuan Zeng, Haoyi Zhang, Zuodong Zhang, Yuxiang Zhao, Hui-Ling Zhen, Ziyang Zheng, Binwu Zhu, Keren Zhu, and Sunan Zou",
     "author_names": [
+      "Lei Chen",
+      "Yiqi Chen",
+      "Zhufei Chu",
+      "Wenji Fang",
       "Tsung-Yi Ho",
+      "Ru Huang",
+      "Yu Huang",
       "Sadaf Khan",
+      "Min Li",
+      "Xingquan Li",
+      "Yu Li",
+      "Yun Liang",
       "Jinwei Liu",
       "Yi Liu",
-      "Zhengyuan Shi",
-      "Ziyi Wang",
-      "Qiang Xu",
-      "Evangeline F.Y. Young",
-      "Bei Yu",
-      "Ziyang Zheng",
-      "Binwu Zhu",
-      "Keren Zhu",
-      "Yiqi Che",
-      "Yun Liang",
       "Yibo Lin",
       "Guojie Luo",
+      "Hongyang Pan",
+      "Zhengyuan Shi",
       "Guangyu Sun",
+      "Dimitrios Tsaras",
       "Runsheng Wang",
+      "Ziyi Wang",
       "Xinming Wei",
+      "Zhiyao Xie",
+      "Qiang Xu",
       "Chenhao Xue",
+      "Junchi Yan",
+      "Jun Yang",
+      "Bei Yu",
+      "Mingxuan Yuan",
+      "Evangeline F. Y. Young",
+      "Xuan Zeng",
       "Haoyi Zhang",
       "Zuodong Zhang",
       "Yuxiang Zhao",
-      "Sunan Zou",
-      "Lei Chen",
-      "Yu Huang",
-      "Min Li",
-      "Dimitrios Tsaras",
-      "Mingxuan Yuan",
       "Hui-Ling Zhen",
-      "Zhufei Chu",
-      "Wenji Fang",
-      "Xingquan Li",
-      "Zhiyao Xie"
+      "Ziyang Zheng",
+      "Binwu Zhu",
+      "Keren Zhu",
+      "Sunan Zou"
     ],
-    "venue": "SCIENCE CHINA Information Sciences, 2024.",
+    "venue": "Science China Information Sciences, 67, 200402, 2024.",
     "year": 2024,
     "type": "Journal",
     "notes": [
@@ -601,7 +605,7 @@
   {
     "id": "J2",
     "topics": ["physical","analog"],
-    "title": "[Challenges and Opportunities Toward Fully Automated Analog Layout Design](http://www.jos.ac.cn/article/doi/10.1088/1674-4926/41/11/111407)",
+    "title": "[Challenges and Opportunities Toward Fully Automated Analog Layout Design](https://doi.org/10.1088/1674-4926/41/11/111407)",
     "authors": "Hao Chen\\*, Mingjie Liu \\*, Xiyuan Tang\\*, Keren Zhu \\*, Nan Sun and David Z. Pan",
     "author_names": [
       "Hao Chen",
@@ -854,7 +858,7 @@
   {
     "id": "C61",
     "topics": ["ai","analog","modeling"],
-    "title": "PeRIFi: Physics-Infused RF Inverse Design with Parametric Data-Efficient Feasible-Region Sampling",
+    "title": "[PeRIFi: Physics-Infused RF Inverse Design with Parametric Data-Efficient Feasible-Region Sampling](https://doi.org/10.1145/3770743.3804223)",
     "authors": "Siwen Wang, Keren Zhu†, Hyunsu Chae, Zhaori Bi, Zhiang Wang, Changhao Yan and Xuan Zeng†",
     "author_names": [
       "Siwen Wang",
@@ -879,7 +883,7 @@
   {
     "id": "C60",
     "topics": ["synthesis","physical"],
-    "title": "A Physically-aware Framework for Joint MBFF Synthesis with OPTICS-based Debanking",
+    "title": "[A Physically-aware Framework for Joint MBFF Synthesis with OPTICS-based Debanking](https://doi.org/10.1145/3787109.3815229)",
     "authors": "Benchao Zhu, Jiawei Li, Yang Liu, Jianli Chen†, Keren Zhu†",
     "author_names": [
       "Benchao Zhu",
@@ -892,14 +896,13 @@
     "year": 2026,
     "type": "Conference",
     "notes": [
-      "† Corresponding authors",
-      "Accepted"
+      "† Corresponding authors"
     ]
   },
   {
     "id": "C59",
     "topics": ["ai","synthesis","physical"],
-    "title": "PhySeqForm: A Data-Driven, Physical Synthesis Sequence Former",
+    "title": "[PhySeqForm: A Data-Driven, Physical Synthesis Sequence Former](https://doi.org/10.1109/iscas66217.2026.11562162)",
     "authors": "Cunqing Lan\\*, Zijian Jiang\\*, Hongyang Pan†, Zhiang Wang and Keren Zhu†",
     "author_names": [
       "Cunqing Lan",
@@ -920,7 +923,7 @@
   {
     "id": "C58",
     "topics": ["physical","analog"],
-    "title": "HOLMES: Hierarchical Optimization with poLygonal ModEling for Large-Scale AMS Placement",
+    "title": "[HOLMES: Hierarchical Optimization with poLygonal ModEling for Large-Scale AMS Placement](https://doi.org/10.1109/iscas66217.2026.11563028)",
     "authors": "Guanhua Chen, Yujie Yan, Jiahua Liu, Zecheng Xu, Linxi Qiu, Yumao Wu, Zhiang Wang, Changhao Yan, Zhaori Bi, Keren Zhu†",
     "author_names": [
       "Guanhua Chen",
@@ -945,7 +948,7 @@
   {
     "id": "C57",
     "topics": ["ai","synthesis","physical"],
-    "title": "Layout-Aware Standard Cell Synthesis via Reparameterization Multi-Task Bayesian Optimization",
+    "title": "[Layout-Aware Standard Cell Synthesis via Reparameterization Multi-Task Bayesian Optimization](https://doi.org/10.1109/iscas66217.2026.11562658)",
     "authors": "Zhouyang Wu\\*, Ruiyu Lyu\\*, Keren Zhu†, Zhiang Wang, Zhaori Bi, Changhao Yan, Xuan Zeng†",
     "author_names": [
       "Zhouyang Wu",
@@ -968,7 +971,7 @@
   {
     "id": "C56",
     "topics": ["physical"],
-    "title": "RC-Scaled Timing-Driven Routing: Bridging Targeted Timing Optimization and Massively Parallel Global Routing",
+    "title": "[RC-Scaled Timing-Driven Routing: Bridging Targeted Timing Optimization and Massively Parallel Global Routing](https://doi.org/10.1109/iscas66217.2026.11562636)",
     "authors": "Chuyu Wang, Zecheng Xu, Boxiang Song, Zhiang Wang†, Fan Yang†, Keren Zhu† and Xuan Zeng†",
     "author_names": [
       "Chuyu Wang",
@@ -990,7 +993,7 @@
   {
     "id": "C55",
     "topics": ["ai","synthesis"],
-    "title": "LENS-HLS: LLM-Enhanced Learning-based Design Space Exploration for High-Level Synthesis",
+    "title": "[LENS-HLS: LLM-Enhanced Learning-based Design Space Exploration for High-Level Synthesis](https://doi.org/10.1109/fccm68464.2026.00060)",
     "authors": "Yujie Yan, Guanhua Chen, Keren Zhu†",
     "author_names": [
       "Yujie Yan",
@@ -1002,13 +1005,13 @@
     "type": "Conference",
     "notes": [
       "† Corresponding authors",
-      "Accepted (Extended Abstract)"
+      "Extended Abstract"
     ]
   },
   {
     "id": "C54",
     "topics": ["physical"],
-    "title": "Submodular Maximization-inspired Adaptive Routing Bend Space Planning",
+    "title": "[Submodular Maximization-inspired Adaptive Routing Bend Space Planning](https://doi.org/10.23919/date69613.2026.11539174)",
     "authors": "Siting Liu, Peng Xu, Peiyu Liao, Keren Zhu, Yibo Lin, and Bei Yu",
     "author_names": [
       "Siting Liu",
@@ -1031,7 +1034,7 @@
       "synthesis",
       "physical"
     ],
-    "title": "PigMap3: A Physically Aware Incremental Mapping Framework with On-the-fly Post-Layout Critical Path Tracking",
+    "title": "[PigMap3: A Physically Aware Incremental Mapping Framework with On-the-fly Post-Layout Critical Path Tracking](https://doi.org/10.1109/asp-dac66049.2026.11420306)",
     "authors": "Hongyang Pan\\*, Cunqing Lan\\*, Zhiang Wang, Xuan Zeng, Fan Yang, Keren Zhu†",
     "author_names": [
       "Hongyang Pan",
@@ -1052,7 +1055,7 @@
   {
     "id": "C52",
     "topics": ["ai","synthesis"],
-    "title": "[HOLMES-HLS: Holistic Optimization and Learning-based Multi-model Exploration System for High-Level Synthesis](https://ieeexplore.ieee.org/document/)",
+    "title": "[HOLMES-HLS: Holistic Optimization and Learning-based Multi-model Exploration System for High-Level Synthesis](https://doi.org/10.1109/icfpt67023.2025.00037)",
     "authors": "Yujie Yan\\*, Guanhua Chen\\*, Ruiyu Lyu, Huizhen Kuang, Kaiwen Zhou, Hao Chen, Lingli Wang, Keren Zhu†",
     "author_names": [
       "Yujie Yan",
@@ -1075,7 +1078,7 @@
   {
     "id": "C51",
     "topics": ["packaging","modeling"],
-    "title": "[LCTMwalk: GPU-Accelerated Transient Thermal Simulation for Liquid-Cooled 2.5D/3D ICs via Random Walks on Circuit Networks of Modified Compact Thermal Models](https://ieeexplore.ieee.org/document/)",
+    "title": "[LCTMwalk: GPU-Accelerated Transient Thermal Simulation for Liquid-Cooled 2.5D/3D ICs via Random Walks on Circuit Networks of Modified Compact Thermal Models](https://doi.org/10.1109/iccad66269.2025.11240778)",
     "authors": "Zhixuan Dong, Yonghan Luo, Yuan Meng, Changhao Yan, Zhaori Bi, Keren Zhu, Sheng-Guo Wang, Dian Zhou and Xuan Zeng",
     "author_names": [
       "Zhixuan Dong",
@@ -1096,7 +1099,7 @@
   {
     "id": "C50",
     "topics": ["ai","computing"],
-    "title": "[Seeing Through Designs: Attention-Based Knowledge Transfer for Preference-Guided Microarchitecture Search](https://ieeexplore.ieee.org/document/)",
+    "title": "[Seeing Through Designs: Attention-Based Knowledge Transfer for Preference-Guided Microarchitecture Search](https://doi.org/10.1109/iccad66269.2025.11240774)",
     "authors": "Yiyang Zhao, Xuyang Zhao, Zhaori Bi, Ming Zhu, Qiwei Zhan, Keren Zhu, Fan Yang, Changhao Yan, Dian Zhou and Xuan Zeng",
     "author_names": [
       "Yiyang Zhao",
@@ -1118,7 +1121,7 @@
   {
     "id": "C49",
     "topics": ["ai","packaging","modeling"],
-    "title": "[NSTherm: An Error-Bounded Network-Stochastic Fusion Thermal Simulator for Geometry-Adaptable Chiplets via Diffeomorphic Mapping and Neural- Guided Variance Reduction](https://ieeexplore.ieee.org/document/)",
+    "title": "[NSTherm: An Error-Bounded Network-Stochastic Fusion Thermal Simulator for Geometry-Adaptable Chiplets via Diffeomorphic Mapping and Neural- Guided Variance Reduction](https://doi.org/10.1109/iccad66269.2025.11240671)",
     "authors": "Yuan Meng, Yuyan Wang, Zhixuan Dong, Yonghan Luo, Changhao Yan, Keren Zhu, Zhaori Bi, Shengguo Wang, Dian Zhou and Xuan Zeng",
     "author_names": [
       "Yuan Meng",
@@ -1140,7 +1143,7 @@
   {
     "id": "C48",
     "topics": ["analog"],
-    "title": "[MARIO: A Superadditive Multi-Algorithm Interworking Optimization Framework for Analog Circuit Sizing](https://ieeexplore.ieee.org/document/)",
+    "title": "[MARIO: A Superadditive Multi-Algorithm Interworking Optimization Framework for Analog Circuit Sizing](https://doi.org/10.1109/dac63849.2025.11132552)",
     "authors": "Wangzhen Li, Yuan Meng, Ruiyu Lyu, Changhao Yan, Keren Zhu, Zhaori Bi, Dian Zhou and Xuan Zeng",
     "author_names": [
       "Wangzhen Li",
@@ -1160,7 +1163,7 @@
   {
     "id": "C47",
     "topics": ["analog","modeling"],
-    "title": "[Decoupling Analog Circuit Representation from Process for Behavior-Centric Optimization](https://ieeexplore.ieee.org/document/)",
+    "title": "[Decoupling Analog Circuit Representation from Technology for Behavior-Centric Optimization](https://doi.org/10.1109/dac63849.2025.11133189)",
     "authors": "Jintao Li, Haochang Zhi, Jiang Xiao, Keren Zhu<sup>\\*</sup> and Yun Li<sup>\\*</sup>,",
     "author_names": [
       "Jintao Li",
@@ -1179,7 +1182,7 @@
   {
     "id": "C46",
     "topics": ["modeling"],
-    "title": "[GPU Acceleration of A High-precision Stochastic Solver for Steady-state Thermal Analysis with Robin Boundary Conditions](https://ieeexplore.ieee.org/document/)",
+    "title": "[GPU Acceleration of A High-precision Stochastic Solver for Steady-state Thermal Analysis with Robin Boundary Conditions](https://doi.org/10.1109/iseda65950.2025.11101168)",
     "authors": "Yonghan Luo, Yuyan Wang, Zhixuan Dong, Changhao Yan, Zhaori Bi, Keren Zhu, Shengguo Wang, and Xuan Zeng",
     "author_names": [
       "Yonghan Luo",
@@ -1199,7 +1202,7 @@
   {
     "id": "C45",
     "topics": ["physical"],
-    "title": "[Adaptive Preconditioning Guided by Divergence Analysis for Enhanced VLSI Global Placement](https://ieeexplore.ieee.org/document/)",
+    "title": "[Adaptive Preconditioning Guided by Divergence Analysis for Enhanced VLSI Global Placement](https://doi.org/10.1109/iseda65950.2025.11101616)",
     "authors": "Liwen Jiang, Ruiyu Lyu, Fan Yang, and Keren Zhu†",
     "author_names": [
       "Liwen Jiang",
@@ -1220,7 +1223,7 @@
       "analog",
       "modeling"
     ],
-    "title": "PZTA: Accelerating Analog Circuit Sizing With A Transferable Circuit Theory-Inspired Pole-Zero Transient Assertion System",
+    "title": "[PZTA: Accelerating Analog Circuit Sizing With A Transferable Circuit Theory-Inspired Pole-Zero Transient Assertion System](https://doi.org/10.1109/iseda65950.2025.11101254)",
     "authors": "Xiaoyu Zhong, Jintao Li, Zhaori Bi, Yun Li, Fan Yang, Xuan Zeng, and Keren Zhu†",
     "author_names": [
       "Xiaoyu Zhong",
@@ -1242,7 +1245,7 @@
   {
     "id": "C43",
     "topics": ["ai","analog"],
-    "title": "[Multi-Armed Bandits-Based Exploring and Exploiting the High-Dimensional Design Space for Analog Circuit with Adjoint Sensitivity](https://ieeexplore.ieee.org/document/)",
+    "title": "[Multi-Armed Bandits-Based Exploring and Exploiting the High-Dimensional Design Space for Analog Circuit with Adjoint Sensitivity](https://doi.org/10.1109/iseda65950.2025.11100920)",
     "authors": "Ruiyu Lyu, Yuan Meng, Zhaori Bi, Keren Zhu, Changhao Yan, Fan Yang, and Xuan Zeng",
     "author_names": [
       "Ruiyu Lyu",
@@ -1261,7 +1264,7 @@
   {
     "id": "C42",
     "topics": ["analog"],
-    "title": "[Hybrid Automation in Analog Sizing: Synergizing Designer Intuition with Multi-Objective Optimization for Gain-Boosted Amplifiers](https://ieeexplore.ieee.org/document/)",
+    "title": "[Hybrid Automation in Analog Sizing: Synergizing Designer Intuition with Multi-Objective Optimization for Gain-Boosted Amplifiers](https://doi.org/10.1109/iseda65950.2025.11100738)",
     "authors": "Yue Huang, Wangzhen Li, Xiaochuan Peng, Keren Zhu, Fan Yang, and Xuan Zeng",
     "author_names": [
       "Yue Huang",
@@ -1279,7 +1282,7 @@
   {
     "id": "C41",
     "topics": ["physical","computing"],
-    "title": "[DAMIL-DCIM: A Digital CIM Layout Synthesis Framework with Dataflow-Aware Floorplan and MILP-Based Detailed Placement](https://ieeexplore.ieee.org/document/)",
+    "title": "[DAMIL-DCIM: A Digital CIM Layout Synthesis Framework with Dataflow-Aware Floorplan and MILP-Based Detailed Placement](https://doi.org/10.23919/date64628.2025.10992711)",
     "authors": "Chuyu Wang, Ke Hu, Fan Yang, Keren Zhu<sup>\\*</sup>, and Xuan Zeng<sup>\\*</sup>",
     "author_names": [
       "Chuyu Wang",
@@ -1298,7 +1301,7 @@
   {
     "id": "C40",
     "topics": ["synthesis"],
-    "title": "[ELMap: Area-Driven LUT Mapping with k-LUT Network Exact Synthesis](https://ieeexplore.ieee.org/document/)",
+    "title": "[ELMap: Area-Driven LUT Mapping with k-LUT Network Exact Synthesis](https://doi.org/10.23919/date64628.2025.10993190)",
     "authors": "Hongyang Pan, Keren Zhu, Fan Yang, Zhufei Chu and Xuan Zeng",
     "author_names": [
       "Hongyang Pan",
@@ -1356,7 +1359,7 @@
     "topics": [
       "analog"
     ],
-    "title": "[AnalogGym: An Open and Practical Testing Suite for Analog Circuit Synthesis](https://ieeexplore.ieee.org/document/)",
+    "title": "[AnalogGym: An Open and Practical Testing Suite for Analog Circuit Synthesis](https://doi.org/10.1145/3676536.3697117)",
     "authors": "Jintao Li, Haochang Zhi, Ruiyu Lyu, Wangzhen Li, Zhaori Bi<sup>\\*</sup>, Keren Zhu<sup>\\*</sup>, Yanhan Zeng, Weiwei Shan, Changhao Yan, Fan Yang, Yun Li<sup>\\*</sup>, and Xuan Zeng<sup>\\*</sup>",
     "author_names": [
       "Jintao Li",
@@ -1387,7 +1390,7 @@
       "synthesis",
       "physical"
     ],
-    "title": "[Physically Aware Synthesis Revisited: Guiding Technology Mapping with Primitive Logic Gate Placement](https://ieeexplore.ieee.org/document/)",
+    "title": "[Physically Aware Synthesis Revisited: Guiding Technology Mapping with Primitive Logic Gate Placement](https://doi.org/10.1145/3676536.3676676)",
     "authors": "Hongyang Pan, Cunqing Lan, Yiting Liu, Zhiang Wang, Li Shang, Xuan Zeng, Fan Yang and Keren Zhu†",
     "author_names": [
       "Hongyang Pan",
@@ -1411,7 +1414,7 @@
   {
     "id": "C35",
     "topics": ["ai","analog"],
-    "title": "[Revisiting Sensitivity-based Analog Sizing with Derivative-aware Bayesian Optimization and Error-Suppressed Adjoint Analysis](https://ieeexplore.ieee.org/document/)",
+    "title": "[Revisiting Sensitivity-based Analog Sizing with Derivative-aware Bayesian Optimization and Error-Suppressed Adjoint Analysis](https://doi.org/10.1145/3676536.3676736)",
     "authors": "Ruiyu Lyu, Aidong Zhao, Yuan Meng, Zhaori Bi, Keren Zhu, Changhao Yan, Fan Yang, Dian Zhou and Xuan Zeng",
     "author_names": [
       "Ruiyu Lyu",
@@ -1434,7 +1437,7 @@
   {
     "id": "C34",
     "topics": ["ai","physical","analog"],
-    "title": "[AI-Enabled Layout Automation for Analog and RF IC: Current Status and Future Directions](https://ieeexplore.ieee.org/document/)",
+    "title": "[AI-Enabled Layout Automation for Analog and RF IC: Current Status and Future Directions](https://doi.org/10.1109/rfit60557.2024.10812465)",
     "authors": "Chuyu Wang, Fan Yang, and Keren Zhu†",
     "author_names": [
       "Chuyu Wang",
@@ -1451,7 +1454,7 @@
   {
     "id": "C33",
     "topics": ["ai","physical","analog"],
-    "title": "[Performance-driven Analog Routing via Heterogeneous 3DGNN and Potential Relaxation](https://ieeexplore.ieee.org/document/)",
+    "title": "[Performance-driven Analog Routing via Heterogeneous 3DGNN and Potential Relaxation](https://doi.org/10.1145/3649329.3658480)",
     "authors": "Peng Xu, Guojin Chen, Keren Zhu, Tinghuan Chen, Tsung-Yi Ho, and Bei Yu",
     "author_names": [
       "Peng Xu",
