@@ -1,7 +1,7 @@
 {
   "/blog/placement-across-reticle-boundaries/": {
     "title": "从计算任务出发，理解工艺选择",
-    "description": "我们如何理解系统–工艺协同优化：从计算任务出发，谈电源网络与跨光罩芯粒布局。"
+    "description": "从同一个计算任务出发看系统–工艺协同优化，结合电源网络与跨光罩芯粒布局两项工作展开讨论。"
   },
   "/blog/when-algorithmic-exploration-becomes-cheap/": {
     "title": "当算法探索变得廉价",
