@@ -10,7 +10,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to CODA lab at Fudan University. We study design automation and computing systems, bringing together AI, optimization, and physical modeling.
+At CODA lab, we develop optimization and design automation methods for computing systems, studying the interactions between algorithms, architectures, and physical implementation.
 
 In our [research]({{ '/research/' | relative_url }}), we develop methods for chip design and study how applications, architectures, and semiconductor technologies can be optimized together. We look at how algorithms and hardware shape each other, with the aim of making AI and other computing workloads more efficient.
 

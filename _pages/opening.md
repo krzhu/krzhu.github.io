@@ -5,7 +5,7 @@ permalink: /opening/
 nav_section: contact
 ---
 
-We welcome Ph.D. students, master's students, and postdoctoral researchers interested in computing, optimization, and design automation. Students with backgrounds in computer science, integrated circuits, mathematics, and related fields are encouraged to get in touch.
+We welcome Ph.D. students, master's students, and postdoctoral researchers interested in **C**omputing, **O**ptimization, and **D**esign **A**utomation. Students with backgrounds in computer science, integrated circuits, mathematics, and related fields are encouraged to get in touch.
 
 ## Research interests
 
