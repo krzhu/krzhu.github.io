@@ -26,7 +26,7 @@ We welcome applicants from diverse backgrounds. Foundations in mathematics, scie
 - 专业学位博士：电子信息（0854）— 集成电路工程（085403）
 - 专业学位硕士：电子信息
 
-Program and application information is available from the [college](https://icmne.fudan.edu.cn/) and the [Fudan graduate application system](https://gsas.fudan.edu.cn/). You can also read the [2025 recruitment presentation]({{ '/files/20251028_recruit.pdf' | relative_url }}) for more about the group.
+Program and application information is available from the [college](https://icmne.fudan.edu.cn/) and the [Fudan graduate application system](https://gsas.fudan.edu.cn/). You can also read [more about the group]({{ '/opening/guide/' | relative_url }}) for research snapshots, how the group works, and career paths.
 
 <section class="application-details" aria-labelledby="getting-in-touch">
   <h2 id="getting-in-touch">Getting in touch</h2>

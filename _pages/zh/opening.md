@@ -28,7 +28,7 @@ nav_section: contact
 - 专业学位博士：电子信息（0854）— 集成电路工程（085403）
 - 专业学位硕士：电子信息
 
-具体招生与申请信息请参阅[学院网站](https://icmne.fudan.edu.cn/)和[复旦大学研究生报考服务系统](https://gsas.fudan.edu.cn/)。也可以通过[2025 年招生介绍]({{ '/files/20251028_recruit.pdf' | relative_url }})进一步了解课题组。
+具体招生与申请信息请参阅[学院网站](https://icmne.fudan.edu.cn/)和[复旦大学研究生报考服务系统](https://gsas.fudan.edu.cn/)。也可以通过[进一步了解课题组]({{ '/zh/opening/guide/' | relative_url }})查看近期研究示例、课题组日常与职业方向。
 
 <section class="application-details" aria-labelledby="getting-in-touch">
   <h2 id="getting-in-touch">如何联系</h2>
