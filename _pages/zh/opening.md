@@ -7,19 +7,19 @@ english_url: /opening/
 nav_section: contact
 ---
 
-我们欢迎对计算、优化与设计自动化感兴趣的博士生、硕士生和博士后，也欢迎计算机、集成电路、数学及相关专业的同学与我们联系。
+我们长期招收对计算、优化与设计自动化感兴趣的博士生、硕士生和博士后，欢迎计算机、集成电路、数学、物理、自动化及相关专业的同学来信联系。
 
 ## 研究方向
 
-2027年秋季招生关注的方向包括：
+2027 年秋季招生尤其关注以下方向：
 
-- EDA 算法：物理设计、逻辑综合与高层次综合
-- 计算机体系结构、加速器与编译器
-- 存内计算电路设计
+- 计算机体系结构、编译器与软硬件协同设计
+- 机器人、嵌入式系统与实时计算
 - 大模型高效训练与推理
-- 物理仿真与器件感知设计
+- 芯片流片与工艺感知硬件设计
+- 模拟、光子及其他物理载体的计算硬件
 
-编程和算法经验，以及电路、数值仿真或计算机体系结构方面的基础，都有助于开展这些研究。欢迎在自我介绍中谈谈你喜欢做的一个项目或研究问题。
+欢迎不同背景的同学申请。有数学、科学计算或系统工程基础，或者开发过软件、亲手搭建过硬件，都很适合参与这些研究。
 
 ## 学位项目
 
@@ -28,11 +28,11 @@ nav_section: contact
 - 专业学位博士：电子信息（0854）— 集成电路工程（085403）
 - 专业学位硕士：电子信息
 
-具体招生与申请信息请参阅[学院网站](https://icmne.fudan.edu.cn/)和[复旦大学研究生报考服务系统](https://gsas.fudan.edu.cn/)。也可以通过[2025年招生介绍]({{ '/files/20251028_recruit.pdf' | relative_url }})进一步了解课题组。
+具体招生与申请信息请参阅[学院网站](https://icmne.fudan.edu.cn/)和[复旦大学研究生报考服务系统](https://gsas.fudan.edu.cn/)。也可以通过[2025 年招生介绍]({{ '/files/20251028_recruit.pdf' | relative_url }})进一步了解课题组。
 
 <section class="application-details" aria-labelledby="getting-in-touch">
   <h2 id="getting-in-touch">如何联系</h2>
-  <p>请发送邮件至 <span class="email-text">krzhu AT fudan.edu.cn</span>，附上简短的自我介绍、简历，以及可提供的成绩或排名信息。也欢迎介绍你感兴趣的研究问题。</p>
+  <p>请发邮件至 <span class="email-text">krzhu AT fudan.edu.cn</span>，附上简短的自我介绍和简历，如有成绩或排名信息也请一并提供。来信中可以聊聊做得很开心的项目，或一直感兴趣的研究问题。</p>
   <p>邮件标题请使用以下格式：</p>
   <p><code>[Fudan-Apply] Your name &lt;PhD/MS/PostDoc/Other&gt; &lt;Fall/20XX&gt; &lt;Your affiliation&gt;</code></p>
   <p>例如：<code>[Fudan-Apply] Xiaoming Wang PhD Fall 2027 Fudan University</code>。</p>

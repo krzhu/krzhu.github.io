@@ -5,19 +5,19 @@ permalink: /opening/
 nav_section: contact
 ---
 
-We welcome Ph.D. students, master's students, and postdoctoral researchers interested in computing, optimization, and design automation. Students with backgrounds in computer science, integrated circuits, mathematics, and related fields are encouraged to get in touch.
+We welcome Ph.D. students, master's students, and postdoctoral researchers interested in computing, optimization, and design automation. Students with backgrounds in computer science, integrated circuits, mathematics, physics, automation, and related fields are encouraged to get in touch.
 
 ## Research interests
 
-For Fall 2027, areas of interest include:
+For Fall 2027, we are particularly interested in:
 
-- EDA algorithms: physical design, logic synthesis, and high-level synthesis
-- Computer architecture, accelerators, and compilers
-- Computing-in-memory circuit design
+- Computer architecture, compilers, and hardware–software co-design
+- Robotics, embedded systems, and real-time computing
 - Efficient training and inference for large models
-- Physical simulation and device-aware design
+- Silicon implementation and process-aware hardware design
+- Analog, photonic, and other physical computing hardware
 
-Programming and algorithmic experience are useful, as are backgrounds in circuits, numerical simulation, or computer architecture. In your introduction, tell us about a project or question you have enjoyed working on.
+We welcome applicants from diverse backgrounds. Foundations in mathematics, scientific computing, or systems engineering are useful, as is hands-on experience building software or hardware.
 
 ## Degree programs
 
@@ -30,9 +30,9 @@ Program and application information is available from the [college](https://icmn
 
 <section class="application-details" aria-labelledby="getting-in-touch">
   <h2 id="getting-in-touch">Getting in touch</h2>
-  <p>Please email <span class="email-text">krzhu AT fudan.edu.cn</span> with a short introduction and your CV. Please include your academic record or class rank where available.</p>
+  <p>Please email <span class="email-text">krzhu AT fudan.edu.cn</span> with a short introduction, your CV, and your academic record or class rank where available. In your introduction, tell us about a project or question you have enjoyed working on.</p>
   <p>Use the following subject line:</p>
   <p><code>[Fudan-Apply] Your name &lt;PhD/MS/PostDoc/Other&gt; &lt;Fall/20XX&gt; &lt;Your affiliation&gt;</code></p>
   <p>For example: <code>[Fudan-Apply] Xiaoming Wang PhD Fall 2027 Fudan University</code>.</p>
-  <p lang="zh">邮件请附简短自我介绍、简历及成绩或排名信息，并使用上述标题格式。也欢迎在邮件中介绍你感兴趣的研究问题。</p>
+  <p lang="zh">邮件请附简短自我介绍和简历，如有成绩或排名信息也请一并提供，并使用上述标题格式；来信中可以聊聊做得很开心的项目，或一直感兴趣的研究问题。</p>
 </section>
