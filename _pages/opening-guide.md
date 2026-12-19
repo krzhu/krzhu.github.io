@@ -5,7 +5,7 @@ permalink: /opening/guide/
 nav_section: contact
 ---
 
-Hardware and computing problems increasingly sit between layers: process choices shape circuits, packaging constrains architecture, and AI or robotic workloads reshape hardware design.
+As routine single-layer tuning becomes increasingly automated, the limits of a computing system depend more and more on coupling across layers: process choices shape circuits, packaging constrains architecture, and the energy and real-time demands of AI and robotics tie workloads directly to hardware. Starting from these couplings, we consider algorithms, systems, and hardware together to shape both the design methods and physical forms of next-generation computing systems.
 
 <div class="guide-figures">
   <figure>
