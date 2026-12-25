@@ -1836,7 +1836,10 @@
     "venue": "IEEE/ACM  Asia  and  SouthPacific Design Automation Conference (ASPDAC), Virtual Conference, January 17-20, 2022.",
     "year": 2022,
     "type": "Conference",
-    "notes": []
+    "notes": [
+      "<a href=\"/publications/papers/AP_ASPDAC2022_Zhu.pdf\" style=\"color:#3793ae\">preprint</a> \\| <a href=\"/publications/papers/AP_ASPDAC2022_Zhu_updated.pdf\" style=\"color:#3793ae\">updated preprint</a>",
+      "The update corrects the averages in Table I and the reported area and HPWL reductions. The results for individual circuits are unchanged."
+    ]
   },
   {
     "id": "C14",

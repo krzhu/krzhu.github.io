@@ -25,6 +25,8 @@
   "<a href=\"https://arxiv.org/abs/2408.07886\" style=\"color:#3793ae\">preprint</a>": "<a href=\"https://arxiv.org/abs/2408.07886\" style=\"color:#3793ae\">预印本</a>",
   "(Accepted)": "（已录用）",
   "**Best Paper Candidate Nominated from Track**": "**分会场推荐最佳论文候选**",
+  "<a href=\"/publications/papers/AP_ASPDAC2022_Zhu.pdf\" style=\"color:#3793ae\">preprint</a> \\| <a href=\"/publications/papers/AP_ASPDAC2022_Zhu_updated.pdf\" style=\"color:#3793ae\">updated preprint</a>": "<a href=\"/publications/papers/AP_ASPDAC2022_Zhu.pdf\" style=\"color:#3793ae\">预印本</a> \\| <a href=\"/publications/papers/AP_ASPDAC2022_Zhu_updated.pdf\" style=\"color:#3793ae\">更新版预印本</a>",
+  "The update corrects the averages in Table I and the reported area and HPWL reductions. The results for individual circuits are unchanged.": "更新版更正了表 I 的汇总值及面积和 HPWL 的降幅，各电路的实验数据未变。",
   "<a href=\"https://github.com/magical-eda/OpenSAR\" style=\"color:#3793ae\">source codes</a>": "<a href=\"https://github.com/magical-eda/OpenSAR\" style=\"color:#3793ae\">源码</a>",
   "<a href=\"/publications/papers/A_CICC2021_Yang_slides.pdf\" style=\"color:#3793ae\">slides</a>": "<a href=\"/publications/papers/A_CICC2021_Yang_slides.pdf\" style=\"color:#3793ae\">报告幻灯片</a>",
   "**Best Student Paper Award Nomination**": "**最佳学生论文奖提名**",
